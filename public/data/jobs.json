@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T18:10+00:00",
- "count": 168,
+ "updated": "2026-12-20T18:11+00:00",
+ "count": 166,
  "jobs": [
   {
    "company": "ADCI HYD 13 SEZ",
    "duration": "full_time",
    "found_on": "2026-12-11",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Hyderabad, Telangana",
    "open_roles_at_company": 0,
    "posted": "2026-12-10T18:13:22Z",
@@ -25,7 +25,7 @@
    "title": "Data Engineer I, DSP Analytics",
    "url": "https://www.adzuna.in/details/5997810131?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Ideal entry-level Data Engineer I role matching Python, SQL, and pipeline skills.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": true,
    "pay_rank": 0
@@ -34,7 +34,7 @@
    "company": "Amazon",
    "duration": "",
    "found_on": "2026-12-11",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Hyderabad, Telangana",
    "open_roles_at_company": 0,
    "posted": "2026-12-10T12:43:56Z",
@@ -53,7 +53,7 @@
    "title": "Data Engineer I",
    "url": "https://www.adzuna.in/details/5997131122?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great entry-level Data Engineer I role alignment for candidate's SQL, Python, and backend capabilities.",
-   "days_live": 9,
+   "days_live": 10,
    "freshness": "recent",
    "still_open": true,
    "pay_rank": 0
@@ -62,7 +62,7 @@
    "company": "Optiminastic Infomedia Pvt Ltd",
    "duration": "full_time",
    "found_on": "2026-12-13",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Mumbai, Maharashtra",
    "open_roles_at_company": 0,
    "posted": "2026-12-13T09:46:55Z",
@@ -81,7 +81,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/6002066094?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for entry-level data analyst requiring SQL, data cleaning, and visualization skills.",
-   "days_live": 6,
+   "days_live": 7,
    "freshness": "fresh",
    "still_open": true,
    "pay_rank": 1
@@ -90,7 +90,7 @@
    "company": "Sattva Consulting",
    "duration": "full_time",
    "found_on": "2026-12-18",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Bangalore, Karnataka",
    "open_roles_at_company": 0,
    "posted": "2026-12-18T22:39:12Z",
@@ -109,7 +109,7 @@
    "title": "Data Analyst-IDI",
    "url": "https://www.adzuna.in/details/6009980743?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong fit for an entry-level data analyst skilled in Power BI, SQL, and dashboards.",
-   "days_live": 0,
+   "days_live": 1,
    "freshness": "fresh",
    "still_open": true,
    "pay_rank": 0
@@ -118,7 +118,7 @@
    "company": "Pilgrim",
    "duration": "full_time",
    "found_on": "2026-12-11",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Mumbai, Maharashtra",
    "open_roles_at_company": 0,
    "posted": "2026-12-10T18:22:26Z",
@@ -137,7 +137,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5997829892?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for building automated data ingestion pipelines and structured analytical tables.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": true,
    "pay_rank": 0
@@ -146,7 +146,7 @@
    "company": "TD Synnex",
    "duration": "full_time",
    "found_on": "2026-12-11",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Mumbai, Maharashtra",
    "open_roles_at_company": 0,
    "posted": "2026-12-10T22:25:17Z",
@@ -165,7 +165,7 @@
    "title": "Business Data Analyst",
    "url": "https://www.adzuna.in/details/5998129921?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for candidate's SQL, Power BI, and data modeling experience at HPE.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": true,
    "pay_rank": 0
@@ -174,7 +174,7 @@
    "company": "Hewlett Packard Enterprise",
    "duration": "full_time",
    "found_on": "2026-12-04",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Gurgaon, Haryana",
    "open_roles_at_company": 0,
    "posted": "2026-12-03T22:20:21Z",
@@ -193,7 +193,7 @@
    "title": "Business Analyst",
    "url": "https://www.adzuna.in/details/5988284663?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Business analyst role at HPE where candidate previously completed a data analytics internship.",
-   "days_live": 15,
+   "days_live": 16,
    "freshness": "recent",
    "still_open": true,
    "pay_rank": 0
@@ -202,7 +202,7 @@
    "company": "McCormick & Company",
    "duration": "",
    "found_on": "2026-12-11",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Gurgaon, Haryana",
    "open_roles_at_company": 0,
    "posted": "2026-12-11T06:57:09Z",
@@ -221,7 +221,7 @@
    "title": "DATA ENGINEER",
    "url": "https://www.adzuna.in/details/5998801694?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Relevant data engineering role matching candidate's SQL, Python, and data integration experience.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": true,
    "pay_rank": 0
@@ -230,7 +230,7 @@
    "company": "GSK",
    "duration": "full_time",
    "found_on": "2026-12-04",
-   "last_seen_open": "2026-12-19",
+   "last_seen_open": "2026-12-20",
    "location": "Gurgaon, Haryana",
    "open_roles_at_company": 0,
    "posted": "2026-12-04T22:33:32Z",
@@ -249,7 +249,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5989815061?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Entry-level data analyst position aligning well with candidate's SQL and reporting experience.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": true,
    "pay_rank": 0
@@ -277,7 +277,7 @@
    "title": "Junior Data Analyst",
    "url": "https://www.adzuna.in/details/5998114270?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Perfect match combining treasury quantitative finance context with junior data analyst qualification.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -305,7 +305,7 @@
    "title": "Software Engineer - Intern",
    "url": "https://www.adzuna.in/details/5998136540?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Outstanding match as a software engineer internship at a fintech company aligns with candidate's profile.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -333,7 +333,7 @@
    "title": "Technical Data Analyst Intern",
    "url": "https://www.adzuna.in/details/5974339368?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Perfect match as a technical data analyst internship matching student level and data skills.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -361,7 +361,7 @@
    "title": "Intern, Analytics",
    "url": "https://www.adzuna.in/details/5973691868?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Ideal analytics internship at a major financial services firm, perfectly aligned with candidate profile.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -389,7 +389,7 @@
    "title": "Intern (Bach) Data Engineering",
    "url": "https://www.adzuna.in/details/5961896582?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Perfect match for a student seeking a Data Engineering internship role in India.",
-   "days_live": 37,
+   "days_live": 38,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -417,7 +417,7 @@
    "title": "Technical Data Analyst Intern",
    "url": "https://www.adzuna.in/details/5948187166?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Ideal student internship position matching candidate's data analytics background and degree.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -445,7 +445,7 @@
    "title": "Risk Analyst \u2013 Data Science & Analytics",
    "url": "https://www.adzuna.in/details/5946960674?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Direct alignment with candidate's credit risk simulator and expected credit loss experience.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -473,7 +473,7 @@
    "title": "Risk Analyst \u2013 Data Science & Analytics",
    "url": "https://www.adzuna.in/details/5946960679?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent fit aligning candidate's quantitative risk modeling project with credit analytics.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -501,7 +501,7 @@
    "title": "Risk Analyst \u2013 Data Science & Analytics",
    "url": "https://www.adzuna.in/details/5946960688?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Perfect match for candidate who developed Monte Carlo credit risk simulation models.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -529,7 +529,7 @@
    "title": "Scorecard Developer (Machine Learning Specialist) - Bengaluru",
    "url": "https://www.adzuna.in/details/5947929655?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Outstanding match directly matching candidate's credit risk simulation and PD calibration work.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -557,7 +557,7 @@
    "title": "Intern (Bach) Data Engineering",
    "url": "https://www.adzuna.in/details/5943580134?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Perfect fit for a current ECE student looking for a data engineering internship.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -585,7 +585,7 @@
    "title": "Data Engineer - Big Data, Spark, Python, and Scala",
    "url": "https://www.adzuna.in/details/5997131650?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Trainee level role at Citi ideal for fresh graduates with strong Python and SQL background.",
-   "days_live": 9,
+   "days_live": 10,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -613,7 +613,7 @@
    "title": "Business Data Analyst",
    "url": "https://www.adzuna.in/details/5997131672?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent fit aligning candidate's financial risk modeling knowledge with Citi's enterprise data team.",
-   "days_live": 9,
+   "days_live": 10,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -641,7 +641,7 @@
    "title": "Junior/Associate Data Engineer (Platform and Reliability)",
    "url": "https://www.adzuna.in/details/5983333809?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Perfect entry-level data engineering role matching candidate profile and location.",
-   "days_live": 18,
+   "days_live": 19,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -669,7 +669,7 @@
    "title": "Junior Data Analyst - ESG Data",
    "url": "https://www.adzuna.in/details/5973097218?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Exceptional match for a junior data analyst role in finance, quantitative data, and market research.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -697,7 +697,7 @@
    "title": "Healthcare Data Analyst-Intern",
    "url": "https://www.adzuna.in/details/5973102389?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent 6-month internship at a top actuarial consultancy for a data-focused quantitative candidate.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -725,7 +725,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5961880063?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for financial and operational data analysis, SQL pipelines, and BI dashboards.",
-   "days_live": 37,
+   "days_live": 38,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -753,7 +753,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5957231065?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Exceptional fit combining candidate's quantitative finance, equity backtesting, and data analytics skills.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -781,7 +781,7 @@
    "title": "AM Public-Bengaluru-Associate-Software Engineering",
    "url": "https://www.adzuna.in/details/5949476273?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Exceptional fit combining financial services domain, quantitative skills, and software engineering capabilities.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -809,7 +809,7 @@
    "title": "Associate Data Engineer",
    "url": "https://www.adzuna.in/details/5949508909?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits early-career data engineering role with SQL and Power BI skills.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -837,7 +837,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5948181051?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent match combining ECE background with data engineering for R&D analytics.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -865,7 +865,7 @@
    "title": "Quantitative Engineer - Associate",
    "url": "https://www.adzuna.in/details/5944681436?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent match combining quantitative engineering, financial modeling skills, and associate-level expectations.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -893,7 +893,7 @@
    "title": "Associate, Data Scientist",
    "url": "https://www.adzuna.in/details/5943561950?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Exceptional fit matching candidate's Python, NumPy, pandas, and time-series data analysis capabilities.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -921,7 +921,7 @@
    "title": "Associate - Analytics Data Engineer",
    "url": "https://www.adzuna.in/details/5943577882?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Ideal match for associate analytics data engineering using SQL, Python, and financial data modeling.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -949,7 +949,7 @@
    "title": "Graduate Trainee, Customer Experience Operations, Data and Systems Analytics",
    "url": "https://www.adzuna.in/details/5943586439?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Outstanding fit for a new graduate looking for a data and systems analytics role.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -977,7 +977,7 @@
    "title": "Financial Data Analyst",
    "url": "https://www.adzuna.in/land/ad/5944378953?se=EPEqIQXT8RGpb5ATKhfplw&utm_medium=api&utm_source=3b72f8a6&v=C62D138FBF2879872ED010FDCF8CEDCB957B8C6A",
    "why_it_fits": "Excellent fit aligning quantitative finance knowledge, financial modeling, and data analytics skills.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -1005,7 +1005,7 @@
    "title": "Risk Analyst \u2013 Data Science & Analytics",
    "url": "https://www.adzuna.in/details/5905434332?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Outstanding match combining risk analysis with the candidate's credit risk simulation project.",
-   "days_live": 79,
+   "days_live": 80,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -1033,7 +1033,7 @@
    "title": "Analyst, Data Analytics",
    "url": "https://www.adzuna.in/details/5896367974?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Ideal entry-level data analytics role matching candidate's internship experience and dashboard skills.",
-   "days_live": 86,
+   "days_live": 87,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -1061,7 +1061,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5998961276?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for candidate's quantitative modeling, statistical inference, and Python data science background.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 2
@@ -1089,7 +1089,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5973499260?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit for a Data Analyst role leveraging SQL, Power BI, and Python analytics.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 1
@@ -1117,7 +1117,7 @@
    "title": "Data Analysts - Ahmedabad",
    "url": "https://www.adzuna.in/details/5982733152?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong fit for an entry-level data analyst role involving SQL and business insights.",
-   "days_live": 19,
+   "days_live": 20,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 1
@@ -1145,7 +1145,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5998077619?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Directly matches candidate's core skills in SQL, Power BI, and Python automation.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1173,7 +1173,7 @@
    "title": "Software Engineer 1",
    "url": "https://www.adzuna.in/details/5994548390?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Ideal entry-level software engineering position suitable for a graduating engineering student.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1201,7 +1201,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5994949117?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent domain fit in fintech credit risk and lending with candidate's quant background.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1229,7 +1229,7 @@
    "title": "CRM Analytics Engineer",
    "url": "https://www.adzuna.in/details/5994267425?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great alignment with candidate's quantitative risk modeling and reporting dashboard background.",
-   "days_live": 11,
+   "days_live": 12,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1257,7 +1257,7 @@
    "title": "Data Engineer, Specialist (PITech- Core - Middle Office Team 1)",
    "url": "https://www.adzuna.in/details/5989549986?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Finance middle office data engineer role strongly aligned with financial engineering and DE skills.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1285,7 +1285,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5989788150?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Banking data engineer role matching candidate's data pipeline skills and financial interest.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1313,7 +1313,7 @@
    "title": "Analyst-Data Analytics",
    "url": "https://www.adzuna.in/details/5989789343?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Entry-level data analyst position ideal for candidate's digital analytics and SQL skill set.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1341,7 +1341,7 @@
    "title": "Associate Data Analyst",
    "url": "https://www.adzuna.in/details/5989792664?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Associate-level data analyst position well suited for a quantitative finance and data candidate.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1369,7 +1369,7 @@
    "title": "Analyst-Data Analytics",
    "url": "https://www.adzuna.in/details/5989798640?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Financial risk and operations data analyst role perfectly aligned with candidate background.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1397,7 +1397,7 @@
    "title": "Data Engineer, Specialist",
    "url": "https://www.adzuna.in/details/5989814580?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Finance-focused data engineering role at Vanguard matching candidate's quantitative and data background.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1425,7 +1425,7 @@
    "title": "Associate Data Analyst",
    "url": "https://www.adzuna.in/details/5988296278?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Associate data analyst role perfect for an entry-level candidate with strong analytics skills.",
-   "days_live": 15,
+   "days_live": 16,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1453,7 +1453,7 @@
    "title": "Analyst-Data Analytics",
    "url": "https://www.adzuna.in/details/5989225311?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Entry analyst role in financial risk operations fitting candidate's quantitative data profile.",
-   "days_live": 15,
+   "days_live": 16,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1481,7 +1481,7 @@
    "title": "Associate Data Scientist",
    "url": "https://www.adzuna.in/details/5989225582?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Associate data scientist role matching quantitative modeling, Python, and statistical inference skills.",
-   "days_live": 15,
+   "days_live": 16,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -1509,7 +1509,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5977347068?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for entry-level data analyst position using SQL and dashboarding skills.",
-   "days_live": 24,
+   "days_live": 25,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1537,7 +1537,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5974342283?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "High match for data analytics with credit risk modeling and financial data experience.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1565,7 +1565,7 @@
    "title": "Software Engineer",
    "url": "https://www.adzuna.in/details/5974350420?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great software engineer fit, candidate actively uses Postman and builds FastAPI web services.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1593,7 +1593,7 @@
    "title": "Analyst - Data & Analytics",
    "url": "https://www.adzuna.in/details/5974351910?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent fit combining financial analytics, SQL data processing, and reporting for a leading financial firm.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1621,7 +1621,7 @@
    "title": "Analyst-Data Analytics",
    "url": "https://www.adzuna.in/details/5974354149?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good entry-level data analyst role aligned with SQL, reporting, and financial analytics skills.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1649,7 +1649,7 @@
    "title": "AI Data Analyst",
    "url": "https://www.adzuna.in/details/5973111570?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong alignment with candidate's ECE background, sensor monitoring, and Python data analytics skills.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1677,7 +1677,7 @@
    "title": "Analyst-Data Analytics",
    "url": "https://www.adzuna.in/details/5973691785?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent match for an entry-level data analyst skilled in SQL, Power BI, and financial analytics.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1705,7 +1705,7 @@
    "title": "Analyst-Data Analytics",
    "url": "https://www.adzuna.in/details/5973691797?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong fit for data analytics entry-level position combining SQL, business reporting, and data hygiene.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1733,7 +1733,7 @@
    "title": "SMI Data Analyst 1",
    "url": "https://www.adzuna.in/details/5961884970?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Entry-level Data Analyst role well suited for a quantitative new graduate.",
-   "days_live": 37,
+   "days_live": 38,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1761,7 +1761,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5961897574?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Entry-level analytics role requiring SQL and dashboarding aligns well with candidate experience.",
-   "days_live": 37,
+   "days_live": 38,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1789,7 +1789,7 @@
    "title": "Associate AI/ML Engineer",
    "url": "https://www.adzuna.in/details/5961250915?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Associate-level AI/ML position fits candidate's quantitative and data science background.",
-   "days_live": 38,
+   "days_live": 39,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1817,7 +1817,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5957221776?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great match combining financial domain interest with core data engineering skill set.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1845,7 +1845,7 @@
    "title": "Business Analyst",
    "url": "https://www.adzuna.in/details/5957253329?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Target company where candidate previously interned, offering strong internal alignment.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1873,7 +1873,7 @@
    "title": "Associate Data Analyst",
    "url": "https://www.adzuna.in/details/5957254815?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Associate level role perfectly suitable for a new grad with analytics expertise.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1901,7 +1901,7 @@
    "title": "Power BI Specialist/Data analyst",
    "url": "https://www.adzuna.in/details/5957258439?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong alignment with candidate's direct HPE Power BI and SQL dashboarding experience.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1929,7 +1929,7 @@
    "title": "Associate Software Engineer",
    "url": "https://www.adzuna.in/details/5955812998?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Associate level SDE position perfectly aligned with entry-level engineering profile.",
-   "days_live": 42,
+   "days_live": 43,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1957,7 +1957,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5955817669?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit combining financial services domain with core data engineering focus.",
-   "days_live": 42,
+   "days_live": 43,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -1985,7 +1985,7 @@
    "title": "Data Engineer I, SPIV Data Engineering",
    "url": "https://www.adzuna.in/details/5955888486?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for an entry-level data engineering role requiring Python and SQL skills.",
-   "days_live": 42,
+   "days_live": 43,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -2013,7 +2013,7 @@
    "title": "Software Engineer",
    "url": "https://www.adzuna.in/details/5956584679?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for SDE/Data role at Microsoft suitable for strong engineering profile.",
-   "days_live": 42,
+   "days_live": 43,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -2041,7 +2041,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5949463235?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent match for candidate background in SQL, Power BI reporting, and data analytics.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2069,7 +2069,7 @@
    "title": "Associate Data Scientist - Value and Access Strategy",
    "url": "https://www.adzuna.in/details/5949470281?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent fit for entry-level data scientist role utilizing candidate statistical computing skills.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2097,7 +2097,7 @@
    "title": "US Value & Access Insights - Associate Data Scientist",
    "url": "https://www.adzuna.in/details/5949471595?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong alignment with candidate quantitative focus, statistical modeling, and data science goals.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2125,7 +2125,7 @@
    "title": "Data Scientist (Fraud)",
    "url": "https://www.adzuna.in/details/5949483639?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Directly matches candidate quantitative finance background, statistical modeling, and data science goals.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2153,7 +2153,7 @@
    "title": "Associate Data Scientist - Value & Access Strategy",
    "url": "https://www.adzuna.in/details/5949486731?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for entry-level data scientist target with quantitative and statistical skills.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2181,7 +2181,7 @@
    "title": "Grants Payments Data Analyst",
    "url": "https://www.adzuna.in/details/5949507785?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for Data Analyst role utilizing candidate SQL and automated reporting skills.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2209,7 +2209,7 @@
    "title": "Associate Data Scientist - Value & Access Strategy",
    "url": "https://www.adzuna.in/details/5950495505?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent fit for entry-level data scientist with strong quantitative and statistical background.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2237,7 +2237,7 @@
    "title": "Financial Analyst I (Business Analyst)",
    "url": "https://www.adzuna.in/details/5950495904?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for quantitative finance background, SQL data analysis, and entry-level scope.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2265,7 +2265,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5950495922?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong technical match for candidate core skills in Python, SQL, and data pipelines.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2293,7 +2293,7 @@
    "title": "Data Scientist - Intermediate",
    "url": "https://www.adzuna.in/details/5948206057?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong fit combining credit bureau domain with candidate's quantitative credit risk modeling.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2321,7 +2321,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5948209701?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for entry-level data analytics using SQL, Python, and dashboarding.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2349,7 +2349,7 @@
    "title": "Software Engineer",
    "url": "https://www.adzuna.in/details/5948740264?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit for software engineering and data science intersection at entry level.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2377,7 +2377,7 @@
    "title": "Sustainable Investment/ESG Data Analyst",
    "url": "https://www.adzuna.in/details/5947118414?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit for financial market data domain and entry-level data analyst skill set.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2405,7 +2405,7 @@
    "title": "Data Analyst - NMFC",
    "url": "https://www.adzuna.in/details/5947249662?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Direct match for Power BI visualization and data analysis background from HPE internship.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2433,7 +2433,7 @@
    "title": "Software Engineer - Simulation (Universal Robots, Bangalore - India)",
    "url": "https://www.adzuna.in/details/5947751654?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit combining candidate's ECE hardware background with Rust and simulation experience.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2461,7 +2461,7 @@
    "title": "Analytics Engineer I, Commercialization",
    "url": "https://www.adzuna.in/details/5944678851?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit for entry-level analytics engineer combining Python data modeling and SQL pipeline capabilities.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2489,7 +2489,7 @@
    "title": "Associate Data Engineer",
    "url": "https://www.adzuna.in/details/5944680630?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent fit for an associate data engineer with strong Python, Rust, and SQL background.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2517,7 +2517,7 @@
    "title": "Associate Data Analyst - CSA",
    "url": "https://www.adzuna.in/details/5944716431?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for associate data analyst role focused on data pipelines and Power BI.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2545,7 +2545,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5944719553?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit for financial data analysis leveraging quantitative background, Python, and SQL skills.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2573,7 +2573,7 @@
    "title": "Associate Data Analyst - CSA",
    "url": "https://www.adzuna.in/details/5944719573?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for associate data analyst role focused on data pipelines and Power BI.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2601,7 +2601,7 @@
    "title": "Associate Specialist, Data Analytics",
    "url": "https://www.adzuna.in/details/5944721087?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Entry-level data analytics role at a major financial institution matching candidate skills.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2629,7 +2629,7 @@
    "title": "Software Engineering Associate - Snowflake",
    "url": "https://www.adzuna.in/details/5943584096?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Great fit for associate role combining financial markets domain interest and software skills.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2657,7 +2657,7 @@
    "title": "Finance Data Analyst",
    "url": "https://www.adzuna.in/details/5942383537?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for data analyst role using SQL and Power BI financial reporting experience.",
-   "days_live": 53,
+   "days_live": 54,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2685,35 +2685,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5943357196?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Excellent match for candidate's Python, SQL, statistical analysis, and dashboarding background.",
-   "days_live": 53,
-   "freshness": "stale",
-   "still_open": false,
-   "pay_rank": 0
-  },
-  {
-   "company": "Livec Staffing Services Private Limited",
-   "duration": "",
-   "found_on": "2026-10-17",
-   "last_seen_open": "2026-10-20",
-   "location": "Bangalore, Karnataka",
-   "open_roles_at_company": 0,
-   "posted": "2026-10-17T07:55:28Z",
-   "salary": "",
-   "salary_max": null,
-   "salary_min": null,
-   "salary_predicted": false,
-   "score": 8,
-   "snippet": "Data Analyst (Financial Services Domain) Strong experience in Financial Services Data Domain, preferably with exposure to LBG (Lloyds Banking Group) and Finance-related data environments. Advanced proficiency in SQL-based data analysis, including complex querying, data validation, reconciliation, and reporting. Hands-on experience working with GDW (Global Data Warehouse) and Google Cloud Platform (GCP BigQuery). Excellent analytical and problem-solving skills with the ability to interpret large\u2026",
-   "source": "adzuna",
-   "tailored_bullets": [
-    "Executed walk-forward pairs trading strategy backtest on Nifty 50 equities incorporating realistic cost models.",
-    "Automated manual KPI reporting workflows by authoring optimized SQL scripts during HPE internship.",
-    "Engineered Monte Carlo credit risk simulator in Python using NumPy, SciPy, and Markov chains."
-   ],
-   "title": "Data Analyst \u2013 Financial Services Domain",
-   "url": "https://www.adzuna.in/details/5931482054?utm_medium=api&utm_source=3b72f8a6",
-   "why_it_fits": "Great match for SQL data analysis and quantitative modeling in financial domain.",
-   "days_live": 63,
+   "days_live": 54,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2741,7 +2713,7 @@
    "title": "Data Analyst-I",
    "url": "https://www.adzuna.in/details/5909254450?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Entry-level data analyst role well-suited for candidate's SQL and dashboarding skills.",
-   "days_live": 77,
+   "days_live": 78,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -2769,7 +2741,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5950861733?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Relevant data engineering role matching SQL and data pipeline skills for entry-level applicants.",
-   "days_live": 46,
+   "days_live": 47,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 2
@@ -2797,7 +2769,7 @@
    "title": "Custom Software Engineer - Data Engineering",
    "url": "https://www.adzuna.in/details/5998252576?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's custom software development background combining Rust, Python, FastAPI, and SQL.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 2
@@ -2825,38 +2797,10 @@
    "title": "Data Analyst || Hyderabad & Pune & Bnglr || Hybrid",
    "url": "https://www.adzuna.in/details/5954643825?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Requires strong SQL and analytical skills in banking, aligning well with your background.",
-   "days_live": 43,
+   "days_live": 44,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 2
-  },
-  {
-   "company": "ALTRAIZE",
-   "duration": "full_time",
-   "found_on": "2026-10-17",
-   "last_seen_open": "2026-10-20",
-   "location": "Bangalore, Karnataka",
-   "open_roles_at_company": 0,
-   "posted": "2026-10-17T07:37:32Z",
-   "salary": "INR 300,000 - 600,000/yr",
-   "salary_max": 600000,
-   "salary_min": 300000,
-   "salary_predicted": false,
-   "score": 7,
-   "snippet": "Department: Manufacturing / Operations / Supply Chain Employment Type: Full-time Job Summary We are seeking a detail-oriented and analytical Data Analyst to support our manufacturing operations by collecting, analyzing, and interpreting production data. The ideal candidate will work closely with production, quality, maintenance, and supply chain teams to identify trends, improve operational efficiency, reduce costs, and support data-driven decision-making. Key Responsibilities Collect, clean, a\u2026",
-   "source": "adzuna",
-   "tailored_bullets": [
-    "Consolidated 3 operational data sources into a Power BI reporting layer during HPE internship.",
-    "Automated manual KPI reporting workflows by authoring optimized SQL scripts at HPE.",
-    "Built interactive analytics dashboard for India Department of Post to support operational decision making."
-   ],
-   "title": "Data Analyst \u2013 Manufacturing",
-   "url": "https://www.adzuna.in/details/5931461447?utm_medium=api&utm_source=3b72f8a6",
-   "why_it_fits": "Good match for entry-level data analyst position using Python and SQL data processing.",
-   "days_live": 63,
-   "freshness": "stale",
-   "still_open": false,
-   "pay_rank": 1
   },
   {
    "company": "Omnidian",
@@ -2881,7 +2825,7 @@
    "title": "Software Engineer I/II",
    "url": "https://www.adzuna.in/details/5989788977?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Software engineering role suitable for new grads with backend Python and Rust experience.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 1
@@ -2909,7 +2853,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/6007129569?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for entry-level reporting, SQL automation, and Power BI dashboarding skills.",
-   "days_live": 2,
+   "days_live": 3,
    "freshness": "fresh",
    "still_open": false,
    "pay_rank": 0
@@ -2937,7 +2881,7 @@
    "title": "AI and Machine Learning Engineer",
    "url": "https://www.adzuna.in/details/6002736586?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong alignment with candidate's previous HPE internship experience and Python ML skills.",
-   "days_live": 5,
+   "days_live": 6,
    "freshness": "fresh",
    "still_open": false,
    "pay_rank": 0
@@ -2965,7 +2909,7 @@
    "title": "AWS Data Engineer",
    "url": "https://www.adzuna.in/details/5998131785?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Explicitly mentions junior level building and testing opportunities, matching candidate's SQL and Python skill set.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -2993,7 +2937,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5998136104?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid match for candidate's data engineering skills in SQL, Python, and pipeline automation.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3021,7 +2965,7 @@
    "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
    "url": "https://www.adzuna.in/details/5998141415?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Matches candidate's interest in SDE roles given strong Python, Rust, and backend API expertise.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3049,7 +2993,7 @@
    "title": "Ai / ML Engineer (ML & Data Science Analyst)",
    "url": "https://www.adzuna.in/details/5998147426?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for candidate's Python data science skills and quantitative machine learning project experience.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3077,7 +3021,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5998155045?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good alignment with candidate's remote eligibility and core skills in SQL and Python data engineering.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3105,7 +3049,7 @@
    "title": "MIS & Data Analyst",
    "url": "https://www.adzuna.in/details/5998156688?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's data analysis background and proficiency in SQL and reporting tools.",
-   "days_live": 8,
+   "days_live": 9,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3133,7 +3077,7 @@
    "title": "Data Analyst- MIS and Tableau specialist",
    "url": "https://www.adzuna.in/details/5997131553?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Relevant entry-level data analytics role in financial sector matching SQL and reporting skills.",
-   "days_live": 9,
+   "days_live": 10,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3161,7 +3105,7 @@
    "title": "AI or ML Engineer",
    "url": "https://www.adzuna.in/details/5997134327?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's background in quantitative modeling, Python, statistical inference, and machine learning.",
-   "days_live": 9,
+   "days_live": 10,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3189,7 +3133,7 @@
    "title": "Commercial Data Engineering Specialist",
    "url": "https://www.adzuna.in/details/5997716588?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for candidate's skills in data pipeline engineering, SQL, and analytical dashboard creation.",
-   "days_live": 9,
+   "days_live": 10,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3217,7 +3161,7 @@
    "title": "Data Analyst \u2013 Digital Workplace",
    "url": "https://www.adzuna.in/details/5994791145?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's Power BI and SQL data analysis skills for an analyst role.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3245,7 +3189,7 @@
    "title": "Data Engineer - Data QA",
    "url": "https://www.adzuna.in/details/5994796166?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Relevant role leveraging candidate's experience in SQL reporting automation and data validation.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3273,7 +3217,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5994797031?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good match for data analysis skills, though domain differs from candidate's background.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3301,7 +3245,7 @@
    "title": "Business Analyst (DQ)",
    "url": "https://www.adzuna.in/details/5994797934?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong fit for candidate's data pipeline automation, SQL, and financial domain interest.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3329,7 +3273,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5994924110?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Relevant data engineering role matching candidate's SQL data transformation and pipeline experience.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3357,7 +3301,7 @@
    "title": "Data Scientist (ML models, Python, Statistics)",
    "url": "https://www.adzuna.in/details/5994924159?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's core skills in statistical modeling, hypothesis testing, and Python programming.",
-   "days_live": 10,
+   "days_live": 11,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3385,7 +3329,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5989789523?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Data analyst role leveraging data modeling, trend analysis, and business reporting skills.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3413,7 +3357,7 @@
    "title": "AI/ML Engineer",
    "url": "https://www.adzuna.in/details/5989807443?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "AI/ML engineer role matching candidate's ECE hardware background and Python modeling skills.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3441,7 +3385,7 @@
    "title": "Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake",
    "url": "https://www.adzuna.in/details/5989812732?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Python software engineering role fitting candidate's programming, API, and modeling skills.",
-   "days_live": 14,
+   "days_live": 15,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3469,7 +3413,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5989013709?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Data engineer role building pipelines that matches candidate's backend and SQL capabilities.",
-   "days_live": 15,
+   "days_live": 16,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3497,7 +3441,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5989224072?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Data analyst role fitting candidate's SQL automation, Python, and data modeling experience.",
-   "days_live": 15,
+   "days_live": 16,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3525,7 +3469,7 @@
    "title": "Data Analyst \u2013 Power BI_106593",
    "url": "https://www.adzuna.in/details/5983286297?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for candidate Power BI, SQL, and analytical dashboarding experience.",
-   "days_live": 19,
+   "days_live": 20,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3553,7 +3497,7 @@
    "title": "Supply Chain Data Analyst",
    "url": "https://www.adzuna.in/details/5981947026?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good entry data analyst role aligning well with SQL and Power BI dashboard experience.",
-   "days_live": 20,
+   "days_live": 21,
    "freshness": "recent",
    "still_open": false,
    "pay_rank": 0
@@ -3581,8 +3525,8 @@
    "title": "Data Analyst- AI Enabler",
    "url": "https://www.adzuna.in/details/5981065002?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's data analysis, SQL, and reporting background well for an entry role.",
-   "days_live": 21,
-   "freshness": "recent",
+   "days_live": 22,
+   "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
   },
@@ -3609,7 +3553,7 @@
    "title": "Software Engineer",
    "url": "https://www.adzuna.in/details/5974341496?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for backend software engineering focusing on data pipelines, APIs, and analytics features.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3637,7 +3581,7 @@
    "title": "Software Engineer - Data Engineering",
    "url": "https://www.adzuna.in/details/5974344234?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Software engineering and data pipeline role matching Rust, Python, and SQL skills well.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3665,7 +3609,7 @@
    "title": "Data Analyst - Service Operations",
    "url": "https://www.adzuna.in/details/5974349226?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid data analyst role fitting candidate's SQL, Power BI, and operational analytics experience.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3693,7 +3637,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5974350531?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for Data Scientist role matching quantitative finance, statistics, and Python modeling skills.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3721,7 +3665,7 @@
    "title": "Data Engineer, IN Data Engineering & Analytics",
    "url": "https://www.adzuna.in/details/5974351576?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong Data Engineer position well-aligned with candidate's SQL optimization, Python, and analytics pipeline experience.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3749,7 +3693,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5974353423?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid Data Scientist position fitting candidate's quantitative modeling, statistical inference, and Python capabilities.",
-   "days_live": 27,
+   "days_live": 28,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3777,7 +3721,7 @@
    "title": "Healthcare Data Analyst",
    "url": "https://www.adzuna.in/details/5973113375?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for a full-time data analyst role leveraging SQL and Power BI skills.",
-   "days_live": 28,
+   "days_live": 29,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3805,7 +3749,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5961583593?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Hedge fund Data Scientist role strongly matches candidate's quantitative finance background.",
-   "days_live": 37,
+   "days_live": 38,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3833,7 +3777,7 @@
    "title": "Digital Product Data Analyst",
    "url": "https://www.adzuna.in/details/5960525855?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Financial services background and analytics experience fit well with Apex Group's focus.",
-   "days_live": 38,
+   "days_live": 39,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3861,7 +3805,7 @@
    "title": "Data Engineer - Python Job",
    "url": "https://www.adzuna.in/details/5957024485?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong match for Python and SQL based Data Engineering position.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3889,7 +3833,7 @@
    "title": "Data AnalystNew Mumbai, Maharashtra, India",
    "url": "https://www.adzuna.in/details/5957024746?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid fit for core data analytics and operational reporting.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3917,7 +3861,7 @@
    "title": "Data Analyst, Structured Data Services, APAC",
    "url": "https://www.adzuna.in/details/5957233872?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good entry data analyst role focused on structured data extraction and analysis.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3945,7 +3889,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5957237058?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong fit for quantitative analysis, reporting, and automated data processing.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -3973,7 +3917,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5957237778?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good match for data engineering skills including SQL, Python, and data pipeline building.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -4001,7 +3945,7 @@
    "title": "Analyst, Data Analytics",
    "url": "https://www.adzuna.in/details/5957255339?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's profile in statistical data analytics, SQL, and dashboard building.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -4029,7 +3973,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5957259326?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good match for entry-level data analytics with strong SQL and Power BI background.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -4057,7 +4001,7 @@
    "title": "Data Engineer - DBT & SQL",
    "url": "https://www.adzuna.in/details/5957259941?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good match for data engineering role focusing on SQL and reporting.",
-   "days_live": 41,
+   "days_live": 42,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -4085,7 +4029,7 @@
    "title": "Software Engineer I (Full Stack) - Consumer Intelligence &",
    "url": "https://www.adzuna.in/details/5956495857?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Software Engineer I entry-level role matches candidate's development skills well.",
-   "days_live": 42,
+   "days_live": 43,
    "freshness": "ageing",
    "still_open": false,
    "pay_rank": 0
@@ -4113,7 +4057,7 @@
    "title": "Software Engineer",
    "url": "https://www.adzuna.in/details/5950553819?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good entry-level SDE position matching candidate background in Python backend engineering.",
-   "days_live": 46,
+   "days_live": 47,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4141,7 +4085,7 @@
    "title": "Software Engineer",
    "url": "https://www.adzuna.in/details/5950724382?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "General software engineer role matching candidate Python, Rust, and backend API engineering background.",
-   "days_live": 46,
+   "days_live": 47,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4169,7 +4113,7 @@
    "title": "[India] - Cloud Data Engineer",
    "url": "https://www.adzuna.in/details/5950758530?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate data engineering interest and analytics skill set well for early-career levels.",
-   "days_live": 46,
+   "days_live": 47,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4197,7 +4141,7 @@
    "title": "Consultant - Business Analytics",
    "url": "https://www.adzuna.in/details/5950769023?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for analytics and data consulting skills without explicit high experience requirements.",
-   "days_live": 46,
+   "days_live": 47,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4225,7 +4169,7 @@
    "title": "Software Development Engineer, Alexa Connections",
    "url": "https://www.adzuna.in/details/5950520596?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Suitable software engineering role aligning with candidate programming and backend API experience.",
-   "days_live": 47,
+   "days_live": 48,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4253,7 +4197,7 @@
    "title": "Developer \u2013 Data analytics and engineer",
    "url": "https://www.adzuna.in/details/5948207092?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good alignment with candidate's internship experience building Power BI and SQL reporting.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4281,7 +4225,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5948207928?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid match for candidate's SQL and Python data pipeline development experience.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4309,7 +4253,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5948740187?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Well-aligned with candidate data engineering skills in SQL, Python, and pipeline automation.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4337,7 +4281,7 @@
    "title": "AI/ML Engineer",
    "url": "https://www.adzuna.in/details/5948741641?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate quantitative background and Python scientific modeling skill set well.",
-   "days_live": 48,
+   "days_live": 49,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4365,7 +4309,7 @@
    "title": "Software Engineer - Data Engineering",
    "url": "https://www.adzuna.in/details/5947081624?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Combines software engineering and data pipelines, fitting candidate's ECE and Python skills.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4393,7 +4337,7 @@
    "title": "2027INE - Bangalore Career Fair-F2F (21st & 22nd Nov) Data Engineer",
    "url": "https://www.adzuna.in/details/5947450369?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Hiring event position suited for fresh graduates with data pipeline and coding knowledge.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4421,7 +4365,7 @@
    "title": "Data Scientist/Machine Learning Consultant",
    "url": "https://www.adzuna.in/details/5947506621?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Quantitative analytics role suited for candidate's strong math and statistical modeling skills.",
-   "days_live": 49,
+   "days_live": 50,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4449,7 +4393,7 @@
    "title": "Advanced Analytics Developer",
    "url": "https://www.adzuna.in/details/5944720301?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good match for data analytics developer leveraging Python, SQL, and Power BI expertise.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4477,7 +4421,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5944720989?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid fit for entry-level data engineering, leveraging SQL and Python pipeline skills.",
-   "days_live": 51,
+   "days_live": 52,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4505,7 +4449,7 @@
    "title": "Software Engineer II - Databricks, Python, Pyspark, AWS",
    "url": "https://www.adzuna.in/details/5943579413?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Strong fit for financial technology software engineering using Python, SQL, and data processing.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4533,7 +4477,7 @@
    "title": "Data Engineer",
    "url": "https://www.adzuna.in/details/5943587241?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid alignment with candidate's data engineering, SQL pipeline, and Python automation skills.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4561,7 +4505,7 @@
    "title": "Data Analyst",
    "url": "https://www.adzuna.in/details/5944177116?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for entry-level data analyst proficient in SQL, Python, and Power BI dashboards.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4589,7 +4533,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5944407207?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for data scientist role matching sensor data analytics and IoT experience.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4617,7 +4561,7 @@
    "title": "Data Engineer - AI/ML Products, AOP (Analytics Operations and Programs)",
    "url": "https://www.adzuna.in/details/5944448565?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for data engineering role supporting AI/ML products and quantitative analytics.",
-   "days_live": 52,
+   "days_live": 53,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4645,7 +4589,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5943357191?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Solid match for candidate's statistical modeling, Python data science, and analytical background.",
-   "days_live": 53,
+   "days_live": 54,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4673,7 +4617,7 @@
    "title": "Data Scientist",
    "url": "https://www.adzuna.in/details/5932407500?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Fits candidate's Python machine learning, statistical modeling, and data analysis background.",
-   "days_live": 62,
+   "days_live": 63,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
@@ -4701,7 +4645,7 @@
    "title": "Data Scientist, Machine Learning",
    "url": "https://www.adzuna.in/details/5910218521?utm_medium=api&utm_source=3b72f8a6",
    "why_it_fits": "Good fit for data science, but pharma domain focus is less aligned.",
-   "days_live": 76,
+   "days_live": 77,
    "freshness": "stale",
    "still_open": false,
    "pay_rank": 0
